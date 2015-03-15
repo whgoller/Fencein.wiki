@@ -1,0 +1,1 @@
+This page will allow the tournament administrator to select the tournament that was set up in askfred in preparation for the tournament check-in process. The tournament data from the askfred website will include the club name, tournament name, events in the tournament and a list of all the preregistered fencers for each of the events.
